@@ -1,0 +1,51 @@
+/* Calendar Sidebar Component Styles */
+
+.calendar-container {
+    display: flex;
+    min-height: 100vh;
+    font-family: var(--font-body);
+}
+
+.calendar-sidebar {
+    width: 300px;
+    background: white;
+    padding: var(--space-lg);
+    border-right: 1px solid rgba(43, 45, 66, 0.08);
+}
+
+.calendar-main {
+    flex-grow: 1;
+    padding: var(--space-xl);
+    background: var(--color-cream);
+}
+
+/* Instructions List */
+.instructions-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.instructions-list li {
+    padding: var(--space-xs) 0;
+    color: var(--color-charcoal);
+    font-size: 14px;
+    line-height: 1.6;
+    position: relative;
+    padding-left: 20px;
+}
+
+.instructions-list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--color-ember);
+    font-weight: bold;
+}
+
+/* Event List */
+.event-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}

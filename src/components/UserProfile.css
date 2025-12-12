@@ -1,0 +1,68 @@
+/* User Profile Component Styles */
+
+.user-profile-container {
+    padding: var(--space-xl);
+    background: var(--color-cream);
+    max-width: 600px;
+}
+
+.user-profile-title {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--color-charcoal);
+    margin-bottom: var(--space-lg);
+}
+
+.user-profile-content {
+    background: white;
+    padding: var(--space-lg);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.user-profile-field {
+    margin-bottom: var(--space-md);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-charcoal);
+}
+
+.user-profile-field strong {
+    color: var(--color-ember);
+    font-weight: 600;
+}
+
+.user-profile-button {
+    background: var(--color-ember);
+    color: white;
+    border: none;
+    padding: var(--space-sm) var(--space-lg);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: var(--space-md);
+}
+
+.user-profile-button:hover {
+    background: #e67200;
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.user-profile-button:active {
+    transform: translateY(0);
+}
+
+/* Loading state */
+.user-profile-empty {
+    text-align: center;
+    padding: var(--space-xl);
+}
+
+.user-profile-empty .user-profile-title {
+    margin-bottom: var(--space-md);
+}

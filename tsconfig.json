@@ -16,6 +16,6 @@
     "outDir": "tsc"
   },
   "include": [
-    "src/index.tsx"
+    "src/**/*"
   ]
 }

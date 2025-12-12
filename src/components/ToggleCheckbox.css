@@ -1,0 +1,41 @@
+/* Toggle Checkbox Component Styles */
+
+.toggle-checkbox {
+    color: var(--color-charcoal);
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    user-select: none;
+    transition: color 0.2s ease;
+}
+
+.toggle-checkbox:hover {
+    color: var(--color-ember);
+}
+
+.toggle-checkbox-input {
+    accent-color: var(--color-ember);
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+.toggle-checkbox-label {
+    font-size: 14px;
+}
+
+/* Extendible modifiers */
+.toggle-checkbox--large {
+    gap: var(--space-md);
+}
+
+.toggle-checkbox--large .toggle-checkbox-input {
+    width: 22px;
+    height: 22px;
+}
+
+.toggle-checkbox--large .toggle-checkbox-label {
+    font-size: 16px;
+}

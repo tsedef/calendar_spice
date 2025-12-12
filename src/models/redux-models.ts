@@ -12,7 +12,7 @@ export interface UserProfile {
     interests: string[];
 }
 
-export interface DemoAppState {
+export interface AppState {
   weekendsVisible: boolean
   currentEvents: EventApi[]
 }

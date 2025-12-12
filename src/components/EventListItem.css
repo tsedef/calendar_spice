@@ -1,0 +1,44 @@
+/* Event List Item Component Styles */
+
+.event-list-item {
+    padding: var(--space-sm);
+    margin-bottom: var(--space-xs);
+    background: var(--color-cream);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    list-style: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-list-item:hover {
+    transform: translateX(4px);
+    box-shadow: var(--shadow-sm);
+}
+
+.event-list-item-date {
+    display: block;
+    color: var(--color-ember);
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.event-list-item-title {
+    color: var(--color-charcoal);
+    font-weight: 400;
+}
+
+/* Extendible modifiers */
+.event-list-item--compact {
+    padding: var(--space-xs);
+    font-size: 13px;
+}
+
+.event-list-item--highlighted {
+    background: var(--color-ember);
+    color: white;
+}
+
+.event-list-item--highlighted .event-list-item-date,
+.event-list-item--highlighted .event-list-item-title {
+    color: white;
+}

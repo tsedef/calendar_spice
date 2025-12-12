@@ -25,11 +25,11 @@ const userProfileSlice = createSlice({
     },
 });
 
-const calendarSlice = createSlice({
-    name: 'calendar',
-    initialState: initialState,
+// const calendarSlice = createSlice({
+//     name: 'calendar',
+//     initialState: initialState,
     
-})
+// })
 
 
 //SETS ACTION NAMES

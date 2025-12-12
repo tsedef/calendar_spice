@@ -1,0 +1,33 @@
+/* Sidebar Section Component Styles */
+
+.sidebar-section {
+    padding: var(--space-md) 0;
+    margin-bottom: var(--space-md);
+    border-bottom: 1px solid rgba(43, 45, 66, 0.08);
+}
+
+.sidebar-section:last-child {
+    border-bottom: none;
+}
+
+.sidebar-section-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+    color: var(--color-charcoal);
+    font-family: var(--font-heading);
+}
+
+.sidebar-section-content {
+    color: var(--color-charcoal);
+}
+
+/* Extendible modifiers */
+.sidebar-section--compact {
+    padding: var(--space-sm) 0;
+    margin-bottom: var(--space-sm);
+}
+
+.sidebar-section--no-border {
+    border-bottom: none;
+}
